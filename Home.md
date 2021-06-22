@@ -29,6 +29,6 @@ You will find all of our documentation for the current release below and in the 
     * [Training triUMPF](https://github.com/hallamlab/triUMPF/wiki/6.-Advanced-usage#training)- How can I train triUMPF to my specifications? 
 
 
-* **[Glossary](https://github.com/hallamlab/triUMPF/wiki/7.-Glossary)**- Definitions of a list of concepts.
+* **[Glossary](https://github.com/hallamlab/triUMPF/wiki/7.-Glossary)**- Definitions of a list of concepts. [IN PROGRESS]
 
 Don't see what you're looking for? Create an issue using the GitHub issue tracker.
